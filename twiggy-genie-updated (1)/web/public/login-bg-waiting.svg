@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" role="img" aria-label="Person sitting at a bright white table waiting for food delivery">
+  <!-- Pure white canvas -->
+  <rect width="1440" height="900" fill="#FFFFFF"/>
+
+  <!-- Ultra-soft neutral light pools -->
+  <circle cx="240" cy="490" r="290" fill="#F9FAFB"/>
+  <circle cx="1220" cy="360" r="250" fill="#F9FAFB"/>
+  <circle cx="1150" cy="720" r="160" fill="#F8FAFC"/>
+
+  <!-- Minimal window frame behind person (left) -->
+  <g opacity="0.9">
+    <rect x="78" y="135" width="215" height="275" rx="22" fill="#FFFFFF" stroke="#F0E6DC" stroke-width="2.5"/>
+    <line x1="185" y1="135" x2="185" y2="410" stroke="#F0E6DC" stroke-width="2"/>
+    <line x1="78" y1="272" x2="293" y2="272" stroke="#F0E6DC" stroke-width="2"/>
+    <!-- Soft morning sun -->
+    <circle cx="236" cy="198" r="26" fill="#FDEEE8"/>
+    <!-- Tiny window leaf -->
+    <path d="M108 398 C108 360 122 332 138 320" stroke="#D6C7B8" stroke-width="2.5" stroke-linecap="round"/>
+    <ellipse cx="124" cy="346" rx="13" ry="7" transform="rotate(-32 124 346)" fill="#DFECE3"/>
+    <ellipse cx="144" cy="332" rx="12" ry="6" transform="rotate(-18 144 332)" fill="#D2E4D8"/>
+  </g>
+
+  <!-- Subtle floor shadow -->
+  <ellipse cx="265" cy="786" rx="215" ry="18" fill="#F5EFE8"/>
+
+  <!-- Chair (backrest + legs) -->
+  <path d="M108 468 C108 446 126 432 148 432 H166 C178 432 186 442 184 456 L168 628 H118 L108 468 Z" fill="#F4EDE5" stroke="#DDD0C2" stroke-width="2"/>
+  <rect x="112" y="618" width="110" height="20" rx="10" fill="#EADFD3"/>
+  <path d="M126 638 L112 778" stroke="#D2C3B3" stroke-width="9" stroke-linecap="round"/>
+  <path d="M204 638 L216 778" stroke="#D2C3B3" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Person waiting eagerly for food -->
+  <g>
+    <!-- Trousers / seated legs -->
+    <path d="M158 588 L266 590 C286 590 298 604 298 624 L302 758 L266 758 L258 638 L162 636 Z" fill="#3D3835"/>
+    <!-- Sneakers -->
+    <path d="M262 754 H306 C322 754 332 764 332 775 V782 H260 V754 Z" fill="#FFFFFF" stroke="#D6CBBF" stroke-width="2"/>
+    <path d="M260 774 H332" stroke="#D94E28" stroke-width="4"/>
+
+    <!-- Warm terracotta sweater torso -->
+    <path d="M168 462 C170 434 196 420 226 422 C254 424 274 446 276 476 L278 594 H158 C154 552 162 496 168 462 Z" fill="#D94E28"/>
+    <!-- Soft sweater fold highlight -->
+    <path d="M196 452 C192 494 190 540 192 580" stroke="#E86A45" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Neck -->
+    <rect x="206" y="394" width="28" height="32" rx="12" fill="#E8B89A"/>
+
+    <!-- Head (smiling, looking toward table/phone) -->
+    <circle cx="222" cy="364" r="40" fill="#F0C2A4"/>
+    <!-- Hair -->
+    <path d="M182 362 C178 326 204 306 234 310 C258 313 272 332 264 358 C256 340 242 332 224 334 C206 336 196 348 192 368 Z" fill="#292524"/>
+    <!-- Ear -->
+    <circle cx="186" cy="368" r="8" fill="#E8B89A"/>
+    <!-- Happy eyes + gentle smile looking right -->
+    <circle cx="234" cy="362" r="3.4" fill="#292524"/>
+    <circle cx="250" cy="362" r="3.4" fill="#292524"/>
+    <path d="M234 378 C240 385 248 385 253 378" stroke="#9A4E36" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Soft blush -->
+    <ellipse cx="228" cy="372" rx="6" ry="3.2" fill="#E79B84" opacity="0.45"/>
+
+    <!-- Arm resting on table holding phone -->
+    <path d="M242 462 L302 522 L334 510" stroke="#D94E28" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M332 510 L356 498" stroke="#F0C2A4" stroke-width="18" stroke-linecap="round"/>
+    <!-- Phone tracking order -->
+    <rect x="348" y="468" width="28" height="46" rx="6" transform="rotate(-14 348 468)" fill="#292524"/>
+    <rect x="352" y="473" width="20" height="34" rx="3" transform="rotate(-14 352 473)" fill="#FFF8F3"/>
+    <circle cx="364" cy="488" r="5" fill="#15803D"/>
+
+    <!-- Other hand holding fork gently waiting -->
+    <path d="M204 472 L252 536 L296 544" stroke="#C5411F" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="304" cy="544" r="10" fill="#F0C2A4"/>
+  </g>
+
+  <!-- Dining Table (left side) -->
+  <rect x="268" y="544" width="245" height="18" rx="9" fill="#EADFD3" stroke="#D7C9BA" stroke-width="1.5"/>
+  <rect x="308" y="562" width="16" height="222" rx="6" fill="#DDD0C2"/>
+  <rect x="462" y="562" width="16" height="222" rx="6" fill="#DDD0C2"/>
+
+  <!-- Empty plate + cutlery waiting on table -->
+  <ellipse cx="412" cy="541" rx="44" ry="8" fill="#FFFFFF" stroke="#D6CBBF" stroke-width="2"/>
+  <ellipse cx="412" cy="540" rx="28" ry="4.5" fill="#FAF7F2"/>
+  <!-- Fork & Spoon -->
+  <path d="M352 538 V526 M348 526 V534 M356 526 V534" stroke="#A89F96" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Warm cup of chai/water -->
+  <rect x="464" y="514" width="24" height="30" rx="5" fill="#FFFFFF" stroke="#D6CBBF" stroke-width="2"/>
+  <path d="M472 508 C470 500 476 496 474 488" stroke="#E0D5C8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M481 508 C479 501 485 496 483 489" stroke="#E0D5C8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Floating Delivery ETA Bubble above person -->
+  <g>
+    <rect x="292" y="256" width="150" height="58" rx="18" fill="#FFFFFF" stroke="#EBDCD0" stroke-width="2"/>
+    <path d="M316 314 L306 330 L334 314" fill="#FFFFFF" stroke="#EBDCD0" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="322" cy="285" r="14" fill="#FDEEE8"/>
+    <path d="M322 277 V285 L328 289" stroke="#D94E28" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="346" y="274" width="76" height="8" rx="4" fill="#292524" opacity="0.8"/>
+    <rect x="346" y="288" width="52" height="7" rx="3.5" fill="#D94E28" opacity="0.55"/>
+  </g>
+
+  <!-- Right side: Food on its way (steaming covered cloche + delivery scooter trail) -->
+  <g>
+    <!-- Soft dashed route line -->
+    <path d="M1018 598 C1085 520 1165 612 1265 500" stroke="#E7D8CA" stroke-width="3" stroke-dasharray="8 9" stroke-linecap="round"/>
+
+    <!-- Warm pedestal / platter -->
+    <ellipse cx="1220" cy="462" rx="112" ry="16" fill="#F5EFE8"/>
+    <!-- Cloche dome -->
+    <path d="M1128 456 C1128 400 1168 360 1220 360 C1272 360 1312 400 1312 456 Z" fill="#FDEEE8" stroke="#E5B7A3" stroke-width="2.5"/>
+    <path d="M1156 444 C1160 408 1184 382 1216 378" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="1220" cy="348" r="12" fill="#D94E28"/>
+    <rect x="1114" y="454" width="212" height="14" rx="7" fill="#D94E28"/>
+
+    <!-- Gentle steam curls rising -->
+    <path d="M1182 330 C1176 308 1190 296 1184 276" stroke="#E8C9BB" stroke-width="3" stroke-linecap="round"/>
+    <path d="M1220 322 C1214 296 1230 282 1222 258" stroke="#E2B9A6" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M1258 332 C1252 310 1266 298 1260 278" stroke="#E8C9BB" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Tiny floating spice/leaf accents -->
+    <circle cx="1116" cy="356" r="6" fill="#F3D6C8"/>
+    <circle cx="1328" cy="392" r="5" fill="#DFECE3"/>
+    <circle cx="1096" cy="436" r="4" fill="#F7E5C8"/>
+    <ellipse cx="1312" cy="322" rx="11" ry="5" transform="rotate(-24 1312 322)" fill="#D2E4D8"/>
+
+    <!-- Minimal clock badge bottom right -->
+    <circle cx="1084" cy="676" r="32" fill="#FFFFFF" stroke="#EEE3D9" stroke-width="2"/>
+    <path d="M1070 676 L1080 686 L1100 666" stroke="#15803D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1128" y="662" width="124" height="10" rx="5" fill="#EAE1D8"/>
+    <rect x="1128" y="680" width="84" height="8" rx="4" fill="#F0E8E0"/>
+  </g>
+
+  <!-- Floating gentle sparkles (very subtle) -->
+  <g fill="#EABFA9" opacity="0.55">
+    <circle cx="486" cy="212" r="4"/>
+    <circle cx="964" cy="224" r="5"/>
+    <circle cx="1352" cy="620" r="4"/>
+    <circle cx="92" cy="698" r="4"/>
+  </g>
+</svg>
