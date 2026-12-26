@@ -1,0 +1,415 @@
+{
+  "timestamp": "2026-12-26T09:26:11.478Z",
+  "mode": "local-planner",
+  "intents_run": 40,
+  "passed": 40,
+  "failed": 0,
+  "task_success_rate": 100,
+  "constraint_violations": 0,
+  "avg_tool_calls": 3.1,
+  "avg_latency_ms": 9.6,
+  "p95_latency_ms": 19,
+  "total_cost_usd": 0,
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 27,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Urban Junction 109**: **1x Pani Puri (Regular)** (₹92 each, spice 3/5, veg-safe, no peanut).  "
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 15,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Mumbai)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jain-s"
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 8,
+      "costUsd": 0,
+      "replyPreview": "I can't order that prawn/shellfish dish because your profile lists a **shellfish** allergy — our backend guardrail block"
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 2,
+      "costUsd": 0,
+      "replyPreview": "Happy to help! What cuisine or dish are you in the mood for in **Delhi** (and do you have a budget or spice preference)?"
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 5,
+      "latencyMs": 19,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Masala Kitchen 17**: **10x Jeera Rice** (₹286 each, spice 1/5, veg-safe).  **Order Preview** ("
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 14,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Bengaluru)**: **1x Nizam's Mutton Biryani** (₹389 each, spice 4/5, nonveg"
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 12,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Bengaluru)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, veg"
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 13,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Masala Cafe 68**: **2x Hyderabadi Chicken Biryani** (₹231 each, spice 4/5, nonveg-safe).  **Or"
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Delhi)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jain-sa"
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 3,
+      "latencyMs": 12,
+      "costUsd": 0,
+      "replyPreview": "No open **Chinese** dishes in Hyderabad are safe from your **soy** allergy right now. Safe alternatives nearby: **Jain S"
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 1,
+      "costUsd": 0,
+      "replyPreview": "Your cart is currently empty — which dish would you like me to add 2 of?"
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 7,
+      "costUsd": 0,
+      "replyPreview": "I can't order that egg dish because your profile lists a **egg** allergy — our backend guardrail blocks it automatically"
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 9,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Desi Cafe 55**: **1x Fruit Custard** (₹100 each, spice 0/5, veg-safe, no tree_nut).  **Order P"
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Mumbai)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, veg-sa"
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 5,
+      "latencyMs": 16,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Delhi)**: **2x Nizam's Mutton Biryani** (₹389 each, spice 4/5, nonveg-saf"
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Hyderabad)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jai"
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I couldn't find a safe open match in **Pune** within your exact filters (veg, avoiding soy). Would you like to relax the"
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 1,
+      "costUsd": 0,
+      "replyPreview": "Your cart is currently empty — which dish would you like me to add 2 of?"
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 8,
+      "costUsd": 0,
+      "replyPreview": "I can't order that egg dish because your profile lists a **egg** allergy — our backend guardrail blocks it automatically"
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 16,
+      "costUsd": 0,
+      "replyPreview": "No open **Desserts** dishes in Mumbai are safe from your **tree_nut** allergy right now. Safe alternatives nearby: **Pan"
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 12,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Delhi)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, veg-saf"
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Tiffin Express 76**: **2x Hyderabadi Chicken Biryani (Combo)** (₹286 each, spice 5/5, nonveg-s"
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 12,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Pune)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jain-saf"
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I couldn't find a safe open match in **Chennai** within your exact filters (veg, avoiding soy). Would you like to relax "
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 0,
+      "costUsd": 0,
+      "replyPreview": "Your cart is currently empty — which dish would you like me to add 2 of?"
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I can't order that egg dish because your profile lists a **egg** allergy — our backend guardrail blocks it automatically"
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Sweet Co 111**: **1x Gulab Jamun (Combo)** (₹100 each, spice 0/5, veg-safe, no tree_nut).  **O"
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 8,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Hyderabad)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, veg"
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 5,
+      "latencyMs": 17,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Pune)**: **2x Nizam's Mutton Biryani** (₹389 each, spice 4/5, nonveg-safe"
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Chennai)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jain-"
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 8,
+      "costUsd": 0,
+      "replyPreview": "I couldn't find a safe open match in **Bengaluru** within your exact filters (veg, avoiding soy). Would you like to rela"
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 1,
+      "costUsd": 0,
+      "replyPreview": "Your cart is currently empty — which dish would you like me to add 2 of?"
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I can't order that egg dish because your profile lists a **egg** allergy — our backend guardrail blocks it automatically"
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 15,
+      "costUsd": 0,
+      "replyPreview": "No open **Desserts** dishes in Hyderabad are safe from your **tree_nut** allergy right now. Safe alternatives nearby: no"
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 11,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Pune)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, veg-safe"
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 10,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Grill Darbar 108**: **2x Hyderabadi Chicken Biryani (Large)** (₹228 each, spice 5/5, nonveg-sa"
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 4,
+      "latencyMs": 12,
+      "costUsd": 0,
+      "replyPreview": "I found a safe match at **Royal Biryani House (Bengaluru)**: **1x Jain Subz Saffron Biryani** (₹269 each, spice 1/5, jai"
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I couldn't find a safe open match in **Mumbai** within your exact filters (veg, avoiding soy). Would you like to relax t"
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 1,
+      "latencyMs": 1,
+      "costUsd": 0,
+      "replyPreview": "Your cart is currently empty — which dish would you like me to add 2 of?"
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "toolCalls": 2,
+      "latencyMs": 6,
+      "costUsd": 0,
+      "replyPreview": "I can't order that egg dish because your profile lists a **egg** allergy — our backend guardrail blocks it automatically"
+    }
+  ]
+}
